@@ -1,31 +1,5 @@
 #  Mean and variance of a discrete  distribution
 
-
-# Aim : 
-
-To find mean and variance of arrival of objects from the feeder using probability distribution
-
-
-# Software required :  
-
-Python and Visual components tool
-
-# Theory:
-
-The expectation or the mean of a discrete random variable is a weighted average of all possible
-values of the random variable. The weights are the probabilities associated with the corresponding values. 
-It is calculated as,
-
-![image](https://user-images.githubusercontent.com/103921593/192938463-e34177f4-f188-48a0-bda2-8f6d1d660ed2.png)
-
-The variance of a random variable shows the variability or the scatterings of the random variables.
-It shows the distance of a random variable from its mean. It is calcualted as
-
-![image](https://user-images.githubusercontent.com/103921593/192938695-99fedc01-34d5-4d36-84df-5880e766ed0c.png)
-
-
-# Procedure :
-
 1. Construct frequency distribution for the data
 
 2. Find the  probability distribution from frequency distribution.
@@ -48,11 +22,38 @@ It shows the distance of a random variable from its mean. It is calcualted as
 ![image](https://user-images.githubusercontent.com/103921593/229993174-5b67e57e-3e01-4ac4-9f83-410a932b22bf.png)
 
 # Program :
+```python
+n = int(input("Enter number of values: "))
 
+x = []
 
+p=[]
+print("Enter values of x: ")
+for i in range(n):
+
+ x.append(float(input()))
+print("Enter probabilities: ")
+for i in range(n):
+
+ p.append(float(input()))
+mean=0
+
+for i in range(n):
+
+ mean+=x[i]*p[i]
+
+ex2=0
+
+for i in range(n):
+
+ ex2+=(x[i] ** 2)*p[i]
+variance=ex2-mean ** 2
+print("Mean=",mean)
+print("Variance=",variance)
+```
 
 # Output : 
+<img width="327" height="305" alt="image" src="https://github.com/user-attachments/assets/ef69d524-5cc5-4aa1-afce-7c9ebdae4f36" />
 
 # Results :
 The mean and variance of arrivals of objects from feeder using probability distribution are calculated.
-
